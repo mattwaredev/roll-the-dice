@@ -5,8 +5,7 @@
 ### Features
 * Large readout for the latest roll
 * History of the last `5` rolls (newest-first)
-* `Numbers settings` window with presets (`D4`, `D6`, `D8`, `D10`, `D12`, `D20`).
-* Custom side-count selection.
+* `Numbers settings` window with presets (`D4`, `D6`, `D8`, `D10`, `D12`, `D20`) and custom side-count selection.
 ***
 
 ### Tech Stack
